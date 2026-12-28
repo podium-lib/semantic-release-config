@@ -34,12 +34,12 @@
     "semantic-release": ">=25.0.2"
   },
   "dependencies": {
-    "@semantic-release/changelog": "6.0.3",
-    "@semantic-release/commit-analyzer": "13.0.1",
-    "@semantic-release/git": "10.0.1",
-    "@semantic-release/github": "12.0.11",
-    "@semantic-release/npm": "13.2.0",
-    "@semantic-release/release-notes-generator": "14.1.1"
+    "@semantic-release/changelog": "8.0.0",
+    "@semantic-release/commit-analyzer": "14.0.0",
+    "@semantic-release/git": "12.0.0",
+    "@semantic-release/github": "13.0.2",
+    "@semantic-release/npm": "14.0.1",
+    "@semantic-release/release-notes-generator": "15.0.1"
   },
   "devDependencies": {
     "@podium/eslint-config": "2.0.24",
